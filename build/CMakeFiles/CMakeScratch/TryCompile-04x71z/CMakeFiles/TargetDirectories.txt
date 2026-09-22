@@ -1,0 +1,3 @@
+C:/Users/user/Desktop/Projects/Archive&comp/build/CMakeFiles/CMakeScratch/TryCompile-04x71z/CMakeFiles/cmTC_eacd8.dir
+C:/Users/user/Desktop/Projects/Archive&comp/build/CMakeFiles/CMakeScratch/TryCompile-04x71z/CMakeFiles/edit_cache.dir
+C:/Users/user/Desktop/Projects/Archive&comp/build/CMakeFiles/CMakeScratch/TryCompile-04x71z/CMakeFiles/rebuild_cache.dir

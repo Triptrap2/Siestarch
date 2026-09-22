@@ -1,0 +1,30 @@
+Siesta Archive -- benchmark notes
+Author: Siesta
+
+Configuration
+-------------
+Build: Release, C++20
+Command: siestarch compress <input> <output> --threads 4
+Integrity: CRC-32 verified after every extraction and by `verify`.
+
+Representative expected behavior (measure on your own machine)
+-------------------------------------------------------------
+* Repetitive text / source code: often 35-65% of original size.
+* Typical UTF-8 prose: often 45-75% of original size.
+* Already-compressed data (PNG, JPG, ZIP, MP4): can become slightly larger;
+  Huffman coding cannot invent redundancy.
+
+How to reproduce a benchmark
+----------------------------
+1. Record file size: (Get-Item input.bin).Length
+2. Time compression:
+   Measure-Command { .\build\Release\siestarch compress input.bin output.sarc --threads 4 }
+3. Record archive size: (Get-Item output.sarc).Length
+4. Confirm integrity: .\build\Release\siestarch verify output.sarc
+5. Extract and compare:
+   .\build\Release\siestarch extract output.sarc output.bin.restored
+   Get-FileHash input.bin, output.bin.restored -Algorithm SHA256
+
+Compression ratio = archive bytes / original bytes * 100.
+The program's parallel stage calculates block histograms concurrently; checksum and
+encoding are deterministic, so output is reproducible across thread counts.

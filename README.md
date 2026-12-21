@@ -4,9 +4,11 @@
 
 `siestarch` is a small, dependency-free command-line utility that compresses one file into a portable `.sarc` archive and extracts it safely. It uses canonical Huffman coding, a parallel analysis stage, and CRC-32 integrity verification.
 
-It is a command-line application: run it from PowerShell or Command Prompt. Double-clicking `siestarch.exe` only displays its help briefly because Windows closes the console when the program exits; double-click `run-cli.bat` if you want a visible help window.
+> **Note:** `siestarch` is a CLI application — run it from PowerShell or Command Prompt. Double-clicking `siestarch.exe` closes the window immediately after displaying help; use `run-cli.bat` if you want a persistent help window.
 
 ## Build
+
+Requires CMake and a C++ compiler
 
 ```powershell
 cmake -S . -B build

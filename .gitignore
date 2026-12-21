@@ -1,0 +1,44 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# CMake / Ninja / CTest generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+Testing/
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled binaries and debug symbols
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.exp
+
+# Runtime / test archive outputs (keep tracked sample_test/sample.sarc)
+*.sarc
+!sample_test/sample.sarc
+*.partial
+
+# Editor / IDE / OS files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
